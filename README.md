@@ -4,6 +4,12 @@ Chat em tempo real em que o visitante conversa com um personagem de Brawl Stars.
 
 ![Tela de escolha de personagem](imagens/personagens.png)
 
+## Como surgiu
+
+Fiz o BrawlTalking para uma brincadeira com amigos, que seria um vídeo para o meu canal no YouTube. A ideia era fazer meus amigos acreditarem que estavam conversando com uma IA que conhece muito sobre eles, mas quem respondia era eu, pelo painel.
+
+Depois, eu planejava liberar o projeto para o público do canal também fazer essa pegadinha com os amigos deles. Sempre foi um projeto bobo, feito para a brincadeira.
+
 ## Como funciona
 
 ```mermaid
